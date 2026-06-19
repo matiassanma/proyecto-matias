@@ -1,0 +1,41 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" routerLink="/inicio" (click)="cerrarMenu()">
+      ⚽ Club Cipolletti
+    </a>
+
+    <!-- Botón hamburguesa -->
+    <button class="navbar-toggler" type="button" (click)="toggleMenu()">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" [class.show]="menuAbierto">
+
+      <ul class="navbar-nav ms-auto text-center">
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/inicio.html" (click)="cerrarMenu()">Inicio</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/plantel" (click)="cerrarMenu()">Plantel</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/historia" (click)="cerrarMenu()">Historia</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contacto" (click)="cerrarMenu()">Contacto</a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+</nav>
